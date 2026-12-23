@@ -1,0 +1,5 @@
+<ul>
+  {{- range site.RegularPages.ByTitle }}
+  <li><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></li>
+  {{- end }}
+</ul>
